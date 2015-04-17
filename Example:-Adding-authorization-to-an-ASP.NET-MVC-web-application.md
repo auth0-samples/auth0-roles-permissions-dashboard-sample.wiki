@@ -72,9 +72,9 @@ The next step is to create a new `AuthorizeAttribute` which can show an "Unautho
     }
 ```
 
-And finally actions can now be protected using on or more permissions. Here's how the EmployeeController is protected:
+And finally actions can now be protected using one or more permissions. Here's how the EmployeeController is protected:
 
-```
+```cs
     [AuthorizePermission("employee_read")]
     public class EmployeeController : Controller
     {
