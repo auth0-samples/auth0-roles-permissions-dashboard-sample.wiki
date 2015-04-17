@@ -1,6 +1,6 @@
 ## Modeling Roles and Permissions
 
-The HR Tool is an application where users can manage employee records, holidays, ... Some people can only access the application in read-only mode while others can create records and access sensitive employee data. The sample code for this application is available [here](https://github.com/auth0/auth0-roles-permissions-dashboard-sample/tree/master/examples/asp.net-mvc)
+The HR Tool is an application where users can manage employee records, holidays, ... Some people can only access the application in read-only mode while others can create records and access sensitive employee data. The sample code for this application is available [here](https://github.com/auth0/auth0-roles-permissions-dashboard-sample/tree/master/examples/asp.net-mvc).
 
 You first start by defining the permissions in the dashboard:
 
