@@ -123,4 +123,4 @@ When users authenticate the homepage will show their claims, including the `Role
 
 But when users try to access a page for which they don't have permissions, they'll see this:
 
-![](https://cdn.auth0.com/docs/img/perm-dashboard-hr-claims.png)
+![](https://cdn.auth0.com/docs/img/perm-dashboard-hr-unauthorized.png)
