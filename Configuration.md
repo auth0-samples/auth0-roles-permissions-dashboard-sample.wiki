@@ -1,4 +1,4 @@
-## Dashboard
+## Roles and Permissions Dashboard
 
 To run the dashboard you first need to create an application in Auth0 in which you set the `Allowed Callback URL` to the URL of  your application (eg: http://localhost:2500/).
 
@@ -26,7 +26,7 @@ Finally add the following settings as environment variables or in a **config.jso
 
 **Note:** For now all of this data is stored in a config.json file.
 
-### Rule
+## Rule
 
 [Create a rule in Auth0](https://manage.auth0.com/#/rules) that calls out to the dashboard's API and adds the permissions to the user's token:
 
