@@ -55,3 +55,11 @@ function (user, context, callback) {
 In order for this to work add a configuration setting in the [Auth0 dashboard](https://manage.auth0.com/#/rules) that points to the base url of the dashboard. Eg:
 
 `PERMISSIONS_API_BASE_URL` = `https://fabrikam-roles-permissions.azurewebsites.net`
+
+Add a 'data.json' to in your root file.
+```
+{
+    "permissions": [],
+    "roles": []
+}
+```
